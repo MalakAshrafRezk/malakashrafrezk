@@ -1,6 +1,6 @@
 # Hi there, I'm Malak Ashraf
 
-### Cybersecurity Enthusiast & Passionate Learner | 2rd Year Cybersecurity Student
+### Cybersecurity Enthusiast & Passionate Learner | 3rd Year Cybersecurity Student
 
 Helping teams build secure software environments by breaking into systems before the bad actors do. I bridge the gap between rigorous **Software Testing** and **Offensive Security Analysis**, driven by low-level curiosity, dynamic problem-solving, and a persistent hacker mindset.
 
